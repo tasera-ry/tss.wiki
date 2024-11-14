@@ -10,7 +10,7 @@ Here are manual test cases for system testing of the TSS application. The tests 
 	3. [no email]
 	4. Superuser
 
-Expected result: 
+#### Expected result: 
 A SuperUser is created and is visible in the table
 
 
@@ -24,7 +24,7 @@ A SuperUser is created and is visible in the table
 	3. [no email]
 	4. RangeOfficer
 
-Expected result: 
+#### Expected result: 
 A RangeOfficer is created and is visible in the table
 
 
@@ -38,7 +38,7 @@ A RangeOfficer is created and is visible in the table
 	3. example@example.com
 	4. Association
 
-Expected result: 
+#### Expected result: 
 An association is created and is visible in the table
 
 
@@ -50,7 +50,7 @@ An association is created and is visible in the table
 	2. Outdoor 9m
 	3. s 9
 
-Expected result: 
+#### Expected result: 
 A new track is created and is visible in the table
 
 
@@ -60,7 +60,7 @@ A new track is created and is visible in the table
 2. Change role
 3. Superuser -> RangeOfficer
 
-Expected result: 
+#### Expected result: 
 The role of the user is changed, along with the user rights. 
 The user with updated rights is visible in the table.
 
@@ -72,4 +72,5 @@ Steps:
 3.  
 ...
 
-Expected result: <something happens>
+#### Expected result: 
+<something happens>
