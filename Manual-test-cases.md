@@ -65,7 +65,7 @@ The role of the user is changed, along with the user rights.
 The user with updated rights is visible in the table.
 
 
-Test case 1:  
+### Case NN: Test Case Name
 Steps:  
 1.  
 2.  
